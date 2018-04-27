@@ -5,7 +5,7 @@
     - recipe_id (fk reference to recipes)
     - ingredient_id (fk reference to ingredients)
     - amount (float)
-    - unit_of_measure (fk reference to unit_of_measure?)
+    - unit_of_measure (fk reference to a unit_of_measure table?)
   - API endpoints would then be: /ingredient_recipes/...
 
 
