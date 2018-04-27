@@ -7,4 +7,4 @@
     - amount (float)
     - unit_of_measure (fk reference to a unit_of_measure table?)
   - API endpoints would then be: /ingredient_recipes/...
-  - When (eventually) shopping lists are created, similar units of measure are grouped together to help consolidate the shopping list. Ex: if two recipes call for 1 cup of milk, the shopping list reads "2 cups of milk"
+  - When (eventually) shopping lists are created, similar units of measure are grouped together to help consolidate the shopping list. Ex: if two recipes call for 1 cup of milk, the shopping list reads "2 cups of milk."
