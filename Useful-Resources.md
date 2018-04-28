@@ -6,7 +6,7 @@
   
 [Simple Rails JSON API (incl. many-to-many relationships) ](http://www.thegreatcodeadventure.com/building-a-super-simple-rails-api-json-api-edition-2/)
 
-[Many-to-many relationships in Rails (Jeff Thomas)](https://jeffthomas.xyz/many-to-many-relationships-in-rails/)  
+[Many-to-Many Relationships in Rails (Jeff Thomas)](https://jeffthomas.xyz/many-to-many-relationships-in-rails/)  
 
 ## Authentication  
 
