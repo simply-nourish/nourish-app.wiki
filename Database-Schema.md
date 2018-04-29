@@ -42,15 +42,16 @@ pk = primary key
 ### MealPlans
 - id (pk)
 - user_id (fk reference to Users)
+- name (string)
 
 ### ShoppingLists
 - id (pk)
 - user_id (fk reference to Users)
+- name (string)
 
 ### UnitsOfMeasure
 - id (pk)
 - name (string)
-
 
 ## Join Tables 
 \* = alphabetized per Rails convention
