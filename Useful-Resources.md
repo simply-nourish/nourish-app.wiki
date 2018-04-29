@@ -2,6 +2,10 @@
 
 ## API / RESTful Design
 
+[Roy Fielding, "Architectural Styles and
+the Design of Network-based Software Architectures
+"](http://www.ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm#sec_5_2)   
+
 [REST API Design Guide, National Bank Belgium](https://github.com/NationalBankBelgium/REST-API-Design-Guide/wiki/REST)  
   
 [Simple Rails JSON API (incl. many-to-many relationships) ](http://www.thegreatcodeadventure.com/building-a-super-simple-rails-api-json-api-edition-2/)
