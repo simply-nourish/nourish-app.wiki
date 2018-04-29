@@ -19,6 +19,7 @@ the Design of Network-based Software Architectures
 ## Angular
 
 ## Rails
+[APIs on Rails (Abraham Kuri) (Rails 4)](http://apionrails.icalialabs.com/book)
 
 ## General (Domain knowledge, etc.)  
 
