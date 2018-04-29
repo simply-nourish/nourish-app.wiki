@@ -77,8 +77,8 @@ pk = primary key
 ### Ingredient_Recipe (Recipe ingredients)*
 - ingredient_id (fk reference to Ingredients)
 - recipe_id (fk reference to Recipes)
-- measure_id (fk reference to Measures)
 - amount (float?)
+- measure_id (fk reference to Measures)
 
 ### Recipe_Restriction (Recipe dietary restrictions)*
 - recipe_id (fk reference to Recipes)
