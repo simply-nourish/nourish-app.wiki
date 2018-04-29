@@ -1,8 +1,8 @@
-### Recipes  
+### Recipes 
   
 GET /recipes  
+  
 GET /recipes/:id  
-POST /recipes  
 PUT /recipes/:id  
 DELETE /recipes/:id  
   
@@ -18,9 +18,14 @@ GET /recipes/:id returns:
 }
 
 ### Users  
+  
 \* Need to determine how auth is factored into these endpoints *    
+
 GET /users  
 GET /users/:id  
 POST /users  
 PUT /users/:id  
 DELETE /users/:id  
+
+GET /users/:id/recipes  
+POST /users/:id/recipes
