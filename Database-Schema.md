@@ -49,7 +49,7 @@ pk = primary key
 - user_id (fk reference to Users)
 - name (string)
 
-### UnitsOfMeasure
+### Measures
 - id (pk)
 - name (string)
 
@@ -71,11 +71,13 @@ pk = primary key
 ### Ingredient_ShoppingList (Shopping list ingredients)*
 - list_id (fk reference to ShoppingLists)
 - ingredient_id (fk reference to Ingredients)
+- amount (float?)
+- measure_id (fk reference to Measures)
 
 ### Ingredient_Recipe (Recipe ingredients)*
 - ingredient_id (fk reference to Ingredients)
 - recipe_id (fk reference to Recipes)
-- unit_of_measure_id (fk reference to UnitsOfMeasure)
+- measure_id (fk reference to Measures)
 - amount (float?)
 
 ### Recipe_Restriction (Recipe dietary restrictions)*
