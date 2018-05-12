@@ -8,16 +8,42 @@ POST /users/:id/recipes
 PUT /users/:user_id/recipes/:id  
 DELETE /recipes/:id  
 
-JSON format for GET and POST requests is as follows:
-`{    
-    recipe {   
-      "title": (name),     
-      "summary":(summary),   
-      "instructions": (summary),   
-      "ingredient_recipes_attributes": [ { "id": (id), "name":(name), "measure":(measure) }, ... ]   
-    }  
-}`  
+JSON-formatted responses to GET requests are as follows:
+```
+{    
+  "id" : "(id)",  
+  "title" : "(title)",       
+  "summary" : "(summary)",     
+  "instructions" : "(instructions)",     
+  "ingredient_recipes" : [ 
+              { "measure" : "(measure)", 
+                "amount" : "(amount)", 
+                "ingredient" : { "id" : "(id)", "name" : "(name") }  
+              }, ... ],
+  "user" : { "id" : "(id)", "name" : "(name)" }    
+}
+```  
+
+POST requests should be formatted in JSON as follows: 
    
+```
+{    
+  "recipe" : { 
+    "title" : "(title)",       
+    "summary" : "(summary)",     
+    "instructions" : "(instructions)",     
+    "ingredient_recipes_attributes" : [ 
+                                          { 
+                                            "measure_id" : "(measure_id)", 
+                                            "amount" : "(amount)", 
+                                            "ingredient_id": "(ingredient_id)" 
+                                          }, ... 
+                                       ]
+}
+```  
+
+PUT requests must also be nested under a "recipe" key, but do not require all fields to be present
+
 ## Users   
 
 GET /users  
