@@ -1,4 +1,18 @@
 # API: Active Endpoints
+  
+## Recipes  
+GET /users/:id/recipes  
+GET /users/:user_id/recipes/:id  
+GET /recipes --> gets all recipes   
+POST /users/:id/recipes  
+PUT /users/:user_id/recipes/:id  
+DELETE /recipes/:id  
+   
+## Users   
+
+GET /users  
+GET /users/:id  
+
 
 ## Ingredients and Ingredient-Categories
 
