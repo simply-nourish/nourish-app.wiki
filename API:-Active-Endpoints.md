@@ -9,14 +9,14 @@ PUT /users/:user_id/recipes/:id
 DELETE /recipes/:id  
 
 JSON format for GET and POST requests is as follows:
-{  
-    recipe { 
-      "title": (name),  
-      "summary":(summary),  
-      "instructions": (summary),  
-      "ingredient_recipes_attributes": [ { "id": (id), "name":(name), "measure":(measure) }, ... ]  
-    }
-}
+{    
+    recipe {   
+      "title": (name),     
+      "summary":(summary),   
+      "instructions": (summary),   
+      "ingredient_recipes_attributes": [ { "id": (id), "name":(name), "measure":(measure) }, ... ]   
+    }  
+}  
    
 ## Users   
 
