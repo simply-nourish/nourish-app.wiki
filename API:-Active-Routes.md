@@ -71,7 +71,7 @@ Example account creation with JSON:
   "email" : "(email)"
   "password" : "(password)",
   "password_confirmation" : "(password)",
-  "confirm_success_url" : "(url)     
+  "confirm_success_url" : "(url)"    
 }
 ```
 
