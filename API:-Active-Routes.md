@@ -68,7 +68,7 @@ Example account creation with JSON:
   "last_name" : "(last_name)",  
   "default_servings" : "(default_servings)",  
   "image" : "(image)",  
-  "email" : "(email)"
+  "email" : "(email)",
   "password" : "(password)",
   "password_confirmation" : "(password)",
   "confirm_success_url" : "(url)"    
