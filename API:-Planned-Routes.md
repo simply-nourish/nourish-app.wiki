@@ -1,8 +1,8 @@
-# Meal Plans
+## Meal Plans
 TODO: Integrate Meal Plans into Users + Recipes
 
-# Shopping Lists
+## Shopping Lists
 TODO: Integrate shopping lists into Users + Meal Plans
 
-# Dietary Restrictions
+## Dietary Restrictions
 TODO: Integrate into Users + Recipes
