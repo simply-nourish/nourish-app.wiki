@@ -49,6 +49,31 @@ PUT requests must also be nested under a "recipe" key, but do not require all fi
 GET /users  
 GET /users/:id  
 
+## Auth endpoints (see [the devise_token_auth docs](https://maicolben.gitbooks.io/devise-token-auth/content/docs/usage/))
+
+POST  /auth  (user account creation)  
+DELETE /auth (user account deletion)  
+PUT /auth (user account modify)  
+  
+POST /sign_in (user sign-in)  
+DELETE /sign_out (user sign-out)  
+  
+Example account creation with JSON:  
+
+```
+(POST /auth)
+{
+  "nickname" : "(nickname)",  
+  "first_name" : "(first_name)",       
+  "last_name" : "(last_name)",  
+  "default_servings" : "(default_servings)",  
+  "image" : "(image)",  
+  "email" : "(email)"
+  "password" : "(password)",
+  "password_confirmation" : "(password)",
+  "confirm_success_url" : "(url)     
+}
+```
 
 ## Ingredients and Ingredient-Categories
 
