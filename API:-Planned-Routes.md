@@ -5,4 +5,4 @@ TODO: Integrate Meal Plans into Users + Recipes
 TODO: Integrate shopping lists into Users + Meal Plans
 
 ## Dietary Restrictions
-TODO: Integrate into Users + Recipes
+TODO: Integrate into Users
