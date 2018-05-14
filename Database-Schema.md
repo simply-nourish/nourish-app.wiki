@@ -10,15 +10,16 @@ pk = primary key
 - first_name (string)
 - last_name (string)
 - email (string)
+- nickname (string)
 - password_digest (string)
 - default_servings (int)
 
 ### Recipes
 - id (pk)
-- creator_id (fk reference to Users)
-- summary (string)
-- description (string)
-- steps (string)
+- user_id (fk reference to Users)
+- title (string)
+- summary (text)
+- instructions (text)
 
 ### Ingredients
 - id (pk)
@@ -60,11 +61,11 @@ pk = primary key
 - user_id (fk reference to Users)
 - recipe_id (fk reference to Recipes)
 
-### Restriction_User (User dietary restrictions)*
+### Dietary_Restriction_Users (User dietary restrictions)*
 - user_id (fk reference to Users)
 - restriction_id (fk reference to Restrictions)
 
-### MealPlan_Meal
+### Meal_MealPlan
 - meal_id (fk reference to Meals)
 - mealplan_id (fk reference to MealPlans)
 
@@ -74,12 +75,12 @@ pk = primary key
 - amount (float?)
 - measure_id (fk reference to Measures)
 
-### Ingredient_Recipe (Recipe ingredients)*
+### Ingredient_Recipes (Recipe ingredients)*
 - ingredient_id (fk reference to Ingredients)
 - recipe_id (fk reference to Recipes)
 - amount (float?)
 - measure_id (fk reference to Measures)
 
-### Recipe_Restriction (Recipe dietary restrictions)*
+### Dietary_Restriction_Recipes (Recipe dietary restrictions)*
 - recipe_id (fk reference to Recipes)
 - restriction_id (fk reference to DietaryRestrictions)
