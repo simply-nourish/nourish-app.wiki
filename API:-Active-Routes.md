@@ -20,7 +20,7 @@ JSON-formatted responses to GET requests are as follows:
                 "amount" : "(amount)", 
                 "ingredient" : { "id" : "(id)", "name" : "(name") }  
               }, ... ],
-  "dietary_restrictions" : [ { "id" : "(id)", "name" : "(name)" }, ... ]
+  "dietary_restrictions" : [ { "id" : "(id)", "name" : "(name)"}, ... ]
   "user" : { "id" : "(id)", "name" : "(name)" }    
 }
 ```  
