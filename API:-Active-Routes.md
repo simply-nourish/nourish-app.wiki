@@ -20,7 +20,7 @@ JSON-formatted responses to GET requests are as follows:
                 "amount" : "(amount)", 
                 "ingredient" : { "id" : "(id)", "name" : "(name") }  
               }, ... ],
-  "dietary_restrictions" : [ { "id" : "(id)", "name" : "(name)"}, ... ]
+  "dietary_restrictions" : [ { "id" : "(id)", "name" : "(name)" }, ... ]
   "user" : { "id" : "(id)", "name" : "(name)" }    
 }
 ```  
@@ -42,7 +42,7 @@ POST requests should be formatted in JSON as follows:
                                        ],
     "dietary_restriction_recipes_attributes" : [ 
                                                    {"id" : "(id_1)"}, 
-                                                   {"id" : "(id_2)" }, ... 
+                                                   {"id" : "(id_2)"}, ... 
                                                ]
 }
 ```  
