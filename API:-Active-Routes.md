@@ -40,8 +40,10 @@ POST requests should be formatted in JSON as follows:
                                             "ingredient_id": "(ingredient_id)" 
                                           }, ... 
                                        ],
-    "dietary_restriction_recipes_attributes" : [ {"id" : "(id_1)"}, 
-                                                 {"id" : "(id_2)" }, .... ]
+    "dietary_restriction_recipes_attributes" : [ 
+                                                   {"id" : "(id_1)"}, 
+                                                   {"id" : "(id_2)" }, ... 
+                                               ]
 }
 ```  
 
