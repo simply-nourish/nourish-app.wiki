@@ -91,6 +91,8 @@ You'll need to save these and include them in subsequent requests to remain auth
 
 ## Ingredients and Ingredient-Categories
 
+GET /ingredients  <-- get all ingredients
+  
 GET    /ingredient_categories/:ingredient_category_id/ingredients  
 POST   /ingredient_categories/:ingredient_category_id/ingredients  
   
