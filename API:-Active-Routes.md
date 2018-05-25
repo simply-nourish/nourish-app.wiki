@@ -60,8 +60,8 @@ POST  /auth  (user account creation)
 DELETE /auth (user account deletion)  
 PUT /auth (user account modify)  
   
-POST /sign_in (user sign-in)  
-DELETE /sign_out (user sign-out)  
+POST auth/sign_in (user sign-in)  
+DELETE auth/sign_out (user sign-out)  
   
 Example account creation with JSON:  
 
