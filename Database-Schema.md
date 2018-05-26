@@ -34,12 +34,6 @@ pk = primary key
 - id (pk)
 - name (string)
 
-### Meals
-- id (pk)
-- type (enumerated: breakfast, lunch, dinner, snack)
-- recipe_id (fk reference to Recipes)
-- servings (int)
-
 ### MealPlans
 - id (pk)
 - user_id (fk reference to Users)
@@ -65,9 +59,11 @@ pk = primary key
 - user_id (fk reference to Users)
 - restriction_id (fk reference to Restrictions)
 
-### Meal_MealPlan
-- meal_id (fk reference to Meals)
+### MealPlan_Recipes
+- recipe_id (fk reference to Recipes)
 - mealplan_id (fk reference to MealPlans)
+- day (integral enumerated type: monday, tuesday, ..., sunday)
+- meal (integral enumerated type: breakfast, lunch, dinner, snack)
 
 ### Ingredient_ShoppingList (Shopping list ingredients)*
 - list_id (fk reference to ShoppingLists)
