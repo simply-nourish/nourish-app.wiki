@@ -1,5 +1,5 @@
 # API: Active Endpoints
-  
+
 ## Recipes  
 GET /users/:id/recipes  
 GET /users/:user_id/recipes/:id  
@@ -8,7 +8,8 @@ POST /users/:id/recipes
 PUT /users/:user_id/recipes/:id  
 DELETE /recipes/:id  
 
-JSON-formatted responses to GET requests are as follows:
+JSON-formatted responses to GET requests are as follows. Note that multiple recipes (GET /recipes, for instance) will be returned in an array:
+
 ```
 {    
   "id" : "(id)",  
@@ -21,7 +22,7 @@ JSON-formatted responses to GET requests are as follows:
                 "ingredient" : { "id" : "(id)", "name" : "(name") }  
               }, ... ],
   "dietary_restrictions" : [ { "id" : "(id)", "name" : "(name)" }, ... ]
-  "user" : { "id" : "(id)", "name" : "(name)" }    
+  "user" : { "name" : "(name)" }    
 }
 ```  
 
@@ -86,8 +87,51 @@ access-token
 client
 uid
 ```
-
 You'll need to save these and include them in subsequent requests to remain authenticated.
+
+## Meal Plans    
+  
+GET /users/:id/meal_plans  
+GET /meal_plans/:id  
+POST users/:id/meal_plans/  
+PUT /meal_plans/:id  
+DELETE /meal_plans/:id  
+
+JSON-formatted responses to GET requests are as follows. Note that multiple meal plans (e.g., from GET /users/:id/meal_plans) will be returned in an array:  
+  
+```
+{    
+  "id" : "(id)",  
+  "name" : "(name)",         
+  "meal_plan_recipes" : [ 
+              { "recipe" : { "id": "(id), "title" : "(title)" },
+                "day" : "(day)", 
+                "meal" : "(meal)"
+              }, ... ],
+  "user" : { "name" : "(name)" }    
+}
+```
+
+POST requests should be formatted in JSON as follows:
+
+```
+{    
+  "meal_plan" : { 
+    "name" : "(name)",       
+    "meal_plan_recipes_attributes" : [ 
+                                          { 
+                                            "day" : "(day)", 
+                                            "meal" : "(meal)", 
+                                            "recipe_id": "(recipe_id)" 
+                                          }, ... 
+                                      ]
+}
+```
+Appropriate parameters for "day" are:
+- monday, tuesday, wednesday, thursday, friday, saturday, sunday   
+  
+Appropriate parameters for "meal" are:
+- breakfast, lunch, dinner, snack
 
 ## Ingredients and Ingredient-Categories
 
