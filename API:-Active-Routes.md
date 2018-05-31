@@ -1,8 +1,8 @@
 # API: Active Endpoints
 
 ## Recipes  
-GET /users/:id/recipes  
-GET /users/:user_id/recipes/:id  
+GET /users/:id/recipes 
+GET /recipes/:id 
 GET /recipes --> gets all recipes   
 POST /users/:id/recipes  
 PUT /users/:user_id/recipes/:id  
