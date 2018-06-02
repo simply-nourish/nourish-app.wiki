@@ -104,7 +104,7 @@ JSON-formatted responses to GET requests are as follows. Note that multiple meal
   "id" : "(id)",  
   "name" : "(name)",         
   "meal_plan_recipes" : [ 
-              { "recipe" : { "id": "(id), "title" : "(title)" },
+              { "recipe" : { "id": "(id)", "title" : "(title)" },
                 "day" : "(day)", 
                 "meal" : "(meal)"
               }, ... ],
