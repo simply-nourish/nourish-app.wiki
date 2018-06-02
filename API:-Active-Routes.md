@@ -5,7 +5,7 @@ GET /users/:id/recipes
 GET /recipes/:id   
 GET /recipes --> gets all recipes     
 POST /users/:id/recipes  
-PUT /users/:user_id/recipes/:id  
+PUT /recipes/:id  
 DELETE /recipes/:id  
 
 JSON-formatted responses to GET requests are as follows. Note that multiple recipes (GET /recipes, for instance) will be returned in an array:
