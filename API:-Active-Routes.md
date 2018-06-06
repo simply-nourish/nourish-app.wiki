@@ -159,6 +159,66 @@ To delete a nested resource (i.e., a join table reference), pass the ID of the r
 
 To PUT a new meal_plan_recipe, format similarly to above, but pass all parameters EXCEPT for id.  
 
+## Shopping Lists
+Shopping Lists: New Routes
+GET /users/:id/shopping_lists
+POST /users/:id/shopping_lists
+PUT /shopping_lists/:id
+DELETE /shopping_lists/:id  
+
+JSON format of data returned from the server (say, from a GET request):
+
+```
+{
+"id" : "(id)", 
+"name" : "(shopping list nme)",  
+"meal_plan" : {"id": "(id)", "name": "(meal plan name)"},  
+"user": {"nickname": "(nickname)" },  
+"ingredient_shopping_lists" : [ { 
+           "id": "(id)" 
+           "amount" : "(amount)",   
+           "purchased" : "(true or false)",   
+           "ingredient" : {"id" : "(id)", "name" : "(ingredient name)"  },   
+           "measure" : {"id": "(id)",  "name" : "(measure name)"}    
+            }, ... ]  
+}
+```
+
+JSON format of data for POST-ing to the server:
+
+```
+{
+  "shopping_list" : {
+         "name" : "(shopping list name)",
+         "meal_plan_id" : "(id)"  } 
+}
+```
+
+Note that shopping lists are created from meal plans, but can be amended in PUT requests.
+
+To send a PUT request, format JSON like so (you can pick and choose from the following):
+
+```
+{ 
+   shopping_list:  { 
+       "name" : "(updated name)",
+       "ingredient_shopping_lists_attributes" : [ {
+                          "id": "(id)"
+                          "ingredient_id" : "(measure id)", 
+                          "measure_id" : "(measure id)", 
+                          "amount" : "(amount)",
+                          "purchased" : (true or false),
+                          "_destroy" : (true or false) }, ... ]  
+    }
+ } 
+```
+
+Note that if you want to delete the nested ingredient_shopping_lists_attributes, you just need to pass the ID of the ingredient_shopping_list (id), and set _destroy to a truthy value (1 or true). 
+
+If you do not wish to delete the nested resource, ignore the _destroy parameter.  
+
+If you wish to create a new nested resource, ignore the id parameter (pass the attributes you want to set, and the attribute will be created).  
+
 ## Ingredients and Ingredient-Categories
 
 GET /ingredients  <-- get all ingredients
