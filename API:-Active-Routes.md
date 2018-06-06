@@ -17,11 +17,14 @@ JSON-formatted responses to GET requests are as follows. Note that multiple reci
   "summary" : "(summary)",     
   "instructions" : "(instructions)",     
   "ingredient_recipes" : [ 
-              { "measure" : "(measure)", 
+              { "id" : "(id)",
+                "measure" : "(measure)", 
                 "amount" : "(amount)", 
                 "ingredient" : { "id" : "(id)", "name" : "(name") }  
               }, ... ],
-  "dietary_restrictions" : [ { "id" : "(id)", "name" : "(name)" }, ... ]
+  "dietary_restriction_recipes: " : [ { "id" : "(id)", 
+                                        "recipe_id" : "(recipe_id)", 
+                                        "dietary_restriction": {"id": "(id)", "name": "(name)" } }... ]
   "user" : { "name" : "(name)" }    
 }
 ```  
@@ -49,6 +52,16 @@ POST requests should be formatted in JSON as follows:
 ```  
 
 PUT requests must also be nested under a "recipe" key, but do not require all fields to be present
+
+To delete a nested resource (i.e., a join table reference), pass the ID of the row of the join table (id), and set "_destroy" to 1. For instance, to delete a particular ingredient in a recipe:
+
+```
+{    
+  "recipe" : {    
+    "ingredient_recipes_attributes" : [ { "id": "(id)", "_destroy": "1" } ]
+  }
+}
+```
 
 ## Users   
 
@@ -104,7 +117,8 @@ JSON-formatted responses to GET requests are as follows. Note that multiple meal
   "id" : "(id)",  
   "name" : "(name)",         
   "meal_plan_recipes" : [ 
-              { "recipe" : { "id": "(id)", "title" : "(title)" },
+              { "id": "(id)",
+                "recipe" : { "id": "(id)", "title" : "(title)" },
                 "day" : "(day)", 
                 "meal" : "(meal)"
               }, ... ],
@@ -132,6 +146,18 @@ Appropriate parameters for "day" are:
   
 Appropriate parameters for "meal" are:
 - breakfast, lunch, dinner, snack
+
+To delete a nested resource (i.e., a join table reference), pass the ID of the row of the join table (id), and set "_destroy" to 1. For instance, to delete a particular ingredient in a recipe:
+
+```
+{    
+  "meal_plan" : {    
+    "meal_plan_recipes_attributes" : [ { "id": "(id)", "_destroy": "1" } ]
+  }
+}
+```
+
+To PUT a new meal_plan_recipe, format similarly to above, but pass all parameters EXCEPT for id.  
 
 ## Ingredients and Ingredient-Categories
 
