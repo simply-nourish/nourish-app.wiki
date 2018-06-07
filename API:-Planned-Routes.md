@@ -1,8 +1,2 @@
-## Meal Plans
-TODO: Integrate Meal Plans into Users + Recipes
-
-## Shopping Lists
-TODO: Integrate shopping lists into Users + Meal Plans
-
-## Dietary Restrictions
-TODO: Integrate into Users
+## Admin:
+- Hide PUT/POST/DELETE routes for controllers and models that serve "unauthenticated" data like Ingredients, Measures, and Ingredient_Categories. 
