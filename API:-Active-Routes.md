@@ -243,4 +243,12 @@ GET    /dietary_restrictions
 POST   /dietary_restrictions                          
 GET    /dietary_restrictions/:id                          
 PUT    /dietary_restrictions/:id                           
-DELETE /dietary_restrictions/:id                       
+DELETE /dietary_restrictions/:id        
+
+## Measures  
+GET /measures  
+GET /measures/:id  
+POST /measures  
+PUT /measures/:id  
+DELETE /measures/:id  
+         
