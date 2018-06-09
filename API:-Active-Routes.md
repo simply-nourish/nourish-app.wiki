@@ -160,11 +160,11 @@ To delete a nested resource (i.e., a join table reference), pass the ID of the r
 To PUT a new meal_plan_recipe, format similarly to above, but pass all parameters EXCEPT for id.  
 
 ## Shopping Lists
-Shopping Lists: New Routes
-GET /users/:id/shopping_lists
-POST /users/:id/shopping_lists
-PUT /shopping_lists/:id
-DELETE /shopping_lists/:id  
+  
+GET /users/:id/shopping_lists  
+POST /users/:id/shopping_lists  
+PUT /shopping_lists/:id  
+DELETE /shopping_lists/:id    
 
 JSON format of data returned from the server (say, from a GET request):
 
